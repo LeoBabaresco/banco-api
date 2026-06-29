@@ -1,0 +1,17 @@
+# Binários
+*.exe
+*.out
+banco-api
+
+# Variáveis de ambiente
+.env
+
+# Dependências
+vendor/
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs
+*.log
